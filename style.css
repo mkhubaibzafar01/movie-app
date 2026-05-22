@@ -1,0 +1,74 @@
+/* پورے پیج کے لیے سیٹنگ */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', sans-serif;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    overflow: hidden;
+    position: relative;
+
+}
+
+
+.bg-collage {
+    position: absolute;
+    top: 0; left: 0; width: 100%; height: 100%;
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    grid-template-rows: repeat(4, 1fr);
+    z-index: -1;
+    filter: brightness(0.3) blur(4px); 
+}
+
+.bg-collage div {
+    background-size: cover;
+    background-position: center;
+}
+
+
+.bg-collage div:nth-child(1) { background-image: url('https://image.tmdb.org/t/p/w500/q6y0Go1tsGEsmtXDO03dODJ3ZgP.jpg'); }
+.bg-collage div:nth-child(2) { background-image: url('https://image.tmdb.org/t/p/w500/7WsyChQLEbhF9431gYvW5v1275C.jpg'); }
+.bg-collage div:nth-child(3) { background-image: url('https://image.tmdb.org/t/p/w500/5k7cT917VlR7T1yS6o6Wn0n3m1o.jpg'); }
+
+
+#app-container {
+    background: rgba(0, 0, 0, 0.85);
+    padding: 30px;
+    border-radius: 15px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    width: 350px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.8);
+}
+
+h1 { color: #ff0000; margin-bottom: 20px; }
+
+input {
+    width: 85%;
+    padding: 12px;
+    border-radius: 5px;
+    border: none;
+    margin-bottom: 10px;
+}
+
+button {
+    padding: 10px 20px;
+    background: #ff0000;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+body {
+    background-image: url('https://www.reddit.com/r/deadmeatjames/comments/ttqe0a/so_about_3_days_ago_i_posted_a_wallpaper_of_all/');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    background-color: #000;
+}
